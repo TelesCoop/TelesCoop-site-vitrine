@@ -24,14 +24,14 @@
   },
   "homepage": "https://github.com/TelesCoop/TelesCoop-site-vitrine#readme",
   "dependencies": {
-    "astro": "^7.4.2",
+    "astro": "^7.4.14",
     "js-yaml": "^5.5.0"
   },
   "devDependencies": {
-    "@astrojs/sitemap": "^3.7.4",
-    "@lavamoat/allow-scripts": "^5.1.0",
-    "@tailwindcss/vite": "^4.3.3",
-    "sharp": "^0.35.5",
+    "@astrojs/sitemap": "^3.7.7",
+    "@lavamoat/allow-scripts": "^5.1.1",
+    "@tailwindcss/vite": "^4.3.5",
+    "sharp": "^0.35.6",
     "tailwindcss": "^4.3.3",
     "typescript": "^7.0.2"
   },
